@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Эмина, программистка и копирайтер</title>
+  <meta name="description" content="Эмина пишет тексты и код: сайты, лендинги и тексты для них. Связь в Telegram: @ellin_mammedi.">
+  <meta name="theme-color" content="#f1eafc">
+  <link rel="canonical" href="https://emina.atajan.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://emina.atajan.org/">
+  <meta property="og:title" content="Эмина, программистка и копирайтер">
+  <meta property="og:description" content="Пишу тексты и код. Сайты, лендинги и тексты для них.">
+  <meta property="og:image" content="https://emina.atajan.org/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="marmelad-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+
+  <header class="top">
+    <a class="logo" href="#top" aria-label="Эмина, в начало">
+      <img src="favicon.svg" alt="" width="34" height="34">
+      <span>Эмина</span>
+    </a>
+    <nav aria-label="Разделы">
+      <a href="#work" data-work-link hidden>Работы</a>
+      <a href="#services">Что делаю</a>
+      <a href="#contact">Связаться</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="intro">
+        <h1><span>Привет, я&nbsp;Эмина.</span> <span>Пишу тексты и&nbsp;код.</span></h1>
+        <p>Я&nbsp;программистка и&nbsp;копирайтер. Могу сделать сайт, написать для него слова или взять на&nbsp;себя и&nbsp;то, и&nbsp;другое.</p>
+        <a class="button" href="https://t.me/ellin_mammedi" target="_blank" rel="noopener">Написать в&nbsp;Telegram</a>
+      </div>
+
+      <div class="sheet" data-mode="text">
+        <div class="switch" role="group" aria-label="Показать одно и то же текстом или кодом">
+          <button type="button" data-show="text" aria-pressed="true">Текстом</button>
+          <button type="button" data-show="code" aria-pressed="false">Кодом</button>
+        </div>
+        <div class="stage">
+          <p class="view view-text" data-view="text">Вам нужна <mark class="name" data-k="page">страница</mark>, которую <mark class="value" data-k="read">приятно читать</mark> и&nbsp;которая <mark class="value" data-k="fast">быстро открывается</mark>. Я&nbsp;<mark class="action" data-k="write">напишу текст</mark>, <mark class="action" data-k="build">сверстаю</mark> и&nbsp;<mark class="action" data-k="show">покажу черновик</mark>.</p>
+          <pre class="view view-code" data-view="code" aria-hidden="true"><code>const <mark class="name" data-k="page">страница</mark> = {
+  текст: <mark class="value" data-k="read">"приятно читать"</mark>,
+  сайт: <mark class="value" data-k="fast">"быстро открывается"</mark>,
+};
+
+<mark class="action" data-k="write">напишуТекст</mark>(страница);
+<mark class="action" data-k="build">сверстаю</mark>(страница);
+<mark class="action" data-k="show">покажуЧерновик</mark>(страница);</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work" hidden aria-labelledby="work-title">
+      <h2 id="work-title">Работы</h2>
+      <ul data-work-list></ul>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Лишнее убираю, нужное добавляю</h2>
+      <p class="lead">Правка в&nbsp;тексте и&nbsp;правка в&nbsp;коде устроены одинаково. Вот по&nbsp;одному примеру.</p>
+
+      <div class="halves">
+        <article class="half half-text">
+          <h3>Тексты</h3>
+          <ul>
+            <li>Для сайтов и&nbsp;лендингов</li>
+            <li>Посты для соцсетей</li>
+            <li>Описания товаров и&nbsp;услуг</li>
+            <li>Редактура готового текста</li>
+          </ul>
+          <div class="diff" role="group" aria-label="Пример правки текста">
+            <del>Наша пекарня рада предложить вам широкий ассортимент свежей выпечки</del>
+            <ins>Хлеб из&nbsp;печи каждый день в&nbsp;восемь утра</ins>
+          </div>
+        </article>
+
+        <article class="half half-code">
+          <h3>Код</h3>
+          <ul>
+            <li>Лендинги и&nbsp;сайты-визитки</li>
+            <li>Вёрстка по&nbsp;макету</li>
+            <li>Версия для телефона</li>
+            <li>Правки на&nbsp;готовом сайте</li>
+          </ul>
+          <div class="diff diff-code" role="group" aria-label="Пример правки кода">
+            <del>&lt;div onclick="send()"&gt;Жми сюда&lt;/div&gt;</del>
+            <ins>&lt;button&gt;Отправить заявку&lt;/button&gt;</ins>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <img class="bloom" src="favicon.svg" alt="" width="520" height="520" loading="lazy">
+      <div class="contact-body">
+        <h2 id="contact-title">Нужен текст, сайт или всё вместе?</h2>
+        <p>Напишите, что хотите сделать. Если уже есть черновик, макет или ссылка, пришлите сразу.</p>
+        <a class="button" href="https://t.me/ellin_mammedi" target="_blank" rel="noopener">Написать в&nbsp;Telegram</a>
+        <p class="handle">@ellin_mammedi</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Эмина</footer>
+
+  <script src="projects.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
